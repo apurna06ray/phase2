@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+       <div class="topbar">
+        <div class="left-info">
+            <strong>Admission Helpline:</strong> <a href="tel:+91821025484"> +91 8210 258484</a> | <strong>Email:</strong>
+            <a href="mailto:contact.eternaluniversity.edu.in">eternaluniversity.edu.in</a>
+        </div>
+    </div>
+    <header>
+         <div class="logo-section">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Eternal_University_logo.png" alt="Eternal university logo" class="logo">
+            <h1>Eternal University</h1>
+         </div>
+    
+    <nav>
+       <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="courses.html">Courses</a>
+        <a href="grades.html">Grades</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="contact.html">Contact Us</a>
+        
+    </nav>
+    </header>
+ <main>
+        <h2><u>Submit Feedback</u></h2>
+        <form>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter Name"><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="enter email"><br><br>
+
+            <label>How would you rate this portal?</label><br>
+            <input type="radio" name="rating" value="Excellent"> Excellent
+            <input type="radio" name="rating" value="Good"> Good
+            <input type="radio" name="rating" value="Average"> Average<br><br>
+
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course">
+                <option value="foundation">Foundation of IT</option>
+                <option value="Maths">Mathematics</option>
+                <option value="problem solving">Problem Solving</option>
+            </select><br><br>
+
+            <label for="comments">Your Feedback:</label><br>
+            <textarea id="comments" rows="5" cols="40" placeholder="type feedback..."></textarea><br><br>
+
+            <input type="checkbox" id="subscribe" name="subscribe">
+            <label for="subscribe">Notify me about updates</label><br><br>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 My Student Portal</p>
+    </footer>
+</body>
+</html>
